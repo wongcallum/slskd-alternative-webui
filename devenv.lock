@@ -44,11 +44,11 @@
     "slskd": {
       "flake": false,
       "locked": {
-        "lastModified": 1795983561,
-        "narHash": "sha256-CnM7wzuvHqAjrO2fx6OTgYImc4+04oOtnnp3ZK5iFzM=",
+        "lastModified": 1796521167,
+        "narHash": "sha256-mQelc92cR09thqifqHTwZY0ad2vYFX2Mt4PY/hlHPaw=",
         "owner": "slskd",
         "repo": "slskd",
-        "rev": "64773ef2c80cc2f098016f1f3570aa8760635f64",
+        "rev": "f373cd3f6d4cf7b20ccc13dcd369e8a25656d2a2",
         "type": "github"
       },
       "original": {
